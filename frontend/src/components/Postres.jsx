@@ -29,7 +29,7 @@ const Postres = () => {
   return (
     <div>
         <Header/>
-        <h1>¡¡¡De postres le ofrezco!!!</h1>
+        <h1 style={{color: "green"}}>¡¡¡De postres le ofrezco!!!</h1>
         {postrecitos.map((postrecito)=>(
           <div key={postrecito.id}>
             <h2 className="titulo_secundario">{postrecito.nombre}</h2>

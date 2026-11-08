@@ -20,6 +20,7 @@ const Header = () => {
             <Nav.Link as={Link} className="enlace" to="/">Home</Nav.Link>
             <Nav.Link as={Link} className="enlace" to="/login">Login</Nav.Link>
             <Nav.Link as={Link} className="enlace" to="/signUp">SignUp</Nav.Link>
+            <Nav.Link as={Link} className="enlace" to="/postres">Postres</Nav.Link>
           </Nav>
         </Navbar.Collapse>
 
