@@ -23,7 +23,7 @@ input{
   flex-direction: row;
   justify-content: space-around;
   font-family: Arial, Helvetica, sans-serif;
-  background-color: #408A71;
+  background-color: #8a407a;
   padding: 1rem;
 
 }
@@ -32,26 +32,24 @@ input{
   color: #B0E4CC;
 }
 
-.titulo_principal{
-  color: #408A71;
+.titulo_principal, .titulo_secundario{
+  color: #FF0000;
   text-align: center;
 }
 
 .pie_de_pagina{
-  background-color: #091413;
+  background-color: #8A2A78;
 }
 
 .d-block, .w-100{
   
   height: 300px;
 }
-.titulo_secundario{
-  color: #285A48;
-}
+
 
 .menu, .dia{
-  color:#B0E4CC;
-  background-color:#285A48
+  color:#b3b0e4;
+  background-color:#5a284e
 }
 
 .img-tarjeta {
