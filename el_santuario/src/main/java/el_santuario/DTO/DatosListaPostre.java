@@ -1,6 +1,6 @@
-package el_santuario.el_santuario.DTO;
+package el_santuario.DTO;
 
-import el_santuario.el_santuario.Entity.Postre;
+import el_santuario.Entity.Postre;
 
 public record DatosListaPostre(
         Long id,

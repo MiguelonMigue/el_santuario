@@ -1,10 +1,10 @@
-package el_santuario.el_santuario.Controller;
+package el_santuario.Controller;
 
-import el_santuario.el_santuario.DTO.DatosActualizacionMenuDia;
-import el_santuario.el_santuario.DTO.DatosListaMenuDia;
-import el_santuario.el_santuario.DTO.DatosMenuDia;
-import el_santuario.el_santuario.Entity.MenuDia;
-import el_santuario.el_santuario.Repository.MenuDiaRepository;
+import el_santuario.DTO.DatosActualizacionMenuDia;
+import el_santuario.DTO.DatosListaMenuDia;
+import el_santuario.DTO.DatosMenuDia;
+import el_santuario.Entity.MenuDia;
+import el_santuario.Repository.MenuDiaRepository;
 import jakarta.transaction.Transactional;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;

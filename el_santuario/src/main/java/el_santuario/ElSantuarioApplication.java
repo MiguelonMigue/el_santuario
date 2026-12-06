@@ -1,4 +1,4 @@
-package el_santuario.el_santuario;
+package el_santuario;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

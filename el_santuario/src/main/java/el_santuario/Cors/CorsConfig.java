@@ -1,4 +1,4 @@
-package el_santuario.el_santuario.Cors;
+package el_santuario.Cors;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.bind.annotation.CrossOrigin;

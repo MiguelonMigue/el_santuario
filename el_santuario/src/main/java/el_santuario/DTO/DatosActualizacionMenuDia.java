@@ -1,4 +1,4 @@
-package el_santuario.el_santuario.DTO;
+package el_santuario.DTO;
 
 import jakarta.validation.constraints.NotNull;
 

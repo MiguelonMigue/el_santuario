@@ -1,12 +1,11 @@
-package el_santuario.el_santuario.Entity;
+package el_santuario.Entity;
 
-import el_santuario.el_santuario.DTO.DatosActualizacionMenuDia;
-import el_santuario.el_santuario.DTO.DatosMenuDia;
+import el_santuario.DTO.DatosActualizacionMenuDia;
+import el_santuario.DTO.DatosMenuDia;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
-import lombok.Setter;
 
 @NoArgsConstructor
 @AllArgsConstructor

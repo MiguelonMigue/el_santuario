@@ -1,12 +1,11 @@
-package el_santuario.el_santuario.Controller;
+package el_santuario.Controller;
 
 
-import el_santuario.el_santuario.DTO.DatosActualizacionEspecial;
-import el_santuario.el_santuario.DTO.DatosEspecial;
-import el_santuario.el_santuario.DTO.DatosListaEspecial;
-import el_santuario.el_santuario.DTO.DatosListaMenuDia;
-import el_santuario.el_santuario.Entity.Especial;
-import el_santuario.el_santuario.Repository.EspecialRepository;
+import el_santuario.DTO.DatosActualizacionEspecial;
+import el_santuario.DTO.DatosEspecial;
+import el_santuario.DTO.DatosListaEspecial;
+import el_santuario.Entity.Especial;
+import el_santuario.Repository.EspecialRepository;
 import jakarta.transaction.Transactional;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -14,7 +13,6 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.web.PageableDefault;
 import org.springframework.http.HttpStatus;
-import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;

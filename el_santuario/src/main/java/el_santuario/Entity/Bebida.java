@@ -1,7 +1,7 @@
-package el_santuario.el_santuario.Entity;
+package el_santuario.Entity;
 
-import el_santuario.el_santuario.DTO.DatosActualizacionBebida;
-import el_santuario.el_santuario.DTO.DatosBebida;
+import el_santuario.DTO.DatosActualizacionBebida;
+import el_santuario.DTO.DatosBebida;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;

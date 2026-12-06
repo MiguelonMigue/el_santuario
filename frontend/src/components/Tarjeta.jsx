@@ -1,35 +1,40 @@
-import Salmon from '../assets/salmon_maracuya.jpeg'
-import Card from 'react-bootstrap/Card';
+export default function Tarjeta({ menu }) {
+  const plato = menu ?? {};
+  const titulo = plato.dia ? `Menú del ${plato.dia}` : (plato.nombre ?? "Menú del día");
 
-
-const Tarjeta = () => {
- 
-  const precios = [{
-    id: 1,
-    semana: 'Entre semana',
-    costo: '$18k',
-  },{
-    id: 2,
-    semana: 'Fin de semana y festivos',
-    costo: '$20k'
-  }]
   return (
-   <Card style={{ width: '18rem' }} className='salmon'>
-      <Card.Img variant="top" src={Salmon} />
-      <Card.Body>
-        <Card.Title>Les ofrecermos los más deliciosos y económicos almuerzos del día y especiales</Card.Title>
-        
-          {precios.map((precio)=>(
-            <Card.Text>
-              <h3>{precio.semana}</h3>
-              <p>{precio.costo}</p>
-            </Card.Text>
-          ))}
-        
-        
-      </Card.Body>
-    </Card>
-  )
-}
+    <article className="tarjeta">
+      {plato.urlImagen && (
+        <img
+          src={plato.urlImagen}
+          alt={titulo}
+          className="tarjeta-imagen"
+        />
+      )}
 
-export default Tarjeta
+      <h3>{titulo}</h3>
+
+      {plato.entrada && (
+        <p className="tarjeta-campo">
+          <strong>Entrada:</strong> {plato.entrada}
+        </p>
+      )}
+
+      {plato.proteina && (
+        <p className="tarjeta-campo">
+          <strong>Proteína:</strong> {plato.proteina}
+        </p>
+      )}
+
+      {plato.acompanamiento && (
+        <p className="tarjeta-campo">
+          <strong>Acompañamiento:</strong> {plato.acompanamiento}
+        </p>
+      )}
+
+      {plato.precio !== undefined && plato.precio !== null && (
+        <p className="tarjeta-precio">${plato.precio}</p>
+      )}
+    </article>
+  );
+}

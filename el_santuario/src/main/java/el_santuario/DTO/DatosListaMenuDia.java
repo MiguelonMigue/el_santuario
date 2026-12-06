@@ -1,6 +1,6 @@
-package el_santuario.el_santuario.DTO;
+package el_santuario.DTO;
 
-import el_santuario.el_santuario.Entity.MenuDia;
+import el_santuario.Entity.MenuDia;
 
 public record DatosListaMenuDia(
         Long id,

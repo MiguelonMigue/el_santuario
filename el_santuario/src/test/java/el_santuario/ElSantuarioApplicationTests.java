@@ -1,4 +1,4 @@
-package el_santuario.el_santuario;
+package el_santuario;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -1,11 +1,10 @@
-package el_santuario.el_santuario.Controller;
+package el_santuario.Controller;
 
-import el_santuario.el_santuario.DTO.DatosActualizacionBebida;
-import el_santuario.el_santuario.DTO.DatosBebida;
-import el_santuario.el_santuario.DTO.DatosEspecial;
-import el_santuario.el_santuario.DTO.DatosListaBebida;
-import el_santuario.el_santuario.Entity.Bebida;
-import el_santuario.el_santuario.Repository.BebidaRepository;
+import el_santuario.DTO.DatosActualizacionBebida;
+import el_santuario.DTO.DatosBebida;
+import el_santuario.DTO.DatosListaBebida;
+import el_santuario.Entity.Bebida;
+import el_santuario.Repository.BebidaRepository;
 import jakarta.transaction.Transactional;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -15,7 +14,6 @@ import org.springframework.data.web.PageableDefault;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import org.springframework.web.client.HttpStatusCodeException;
 import org.springframework.web.server.ResponseStatusException;
 
 @RequestMapping("/bebida")

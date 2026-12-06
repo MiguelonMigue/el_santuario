@@ -1,39 +1,63 @@
+import { useEffect, useState } from "react";
 import Tarjeta from "./Tarjeta";
-import Header from "./Header";
-import Footer from "./Footer";
-import Carrusel from "./Carrusel";
-import { useEffect } from "react";
+import { fetchPlatos } from "../data/almuerzos";
 
-const Home = () => {
-  const title = "El Santuario Bistró";
-  const mensaje =
-    "Un lugar perfecto para venir a almorzar con tu familia, pareja y amigos!!!!";
-useEffect(()=>{
-  alert("Buenaas tardes, sigan por favor!!!!")
-})
+export default function Home() {
+  const [menus, setMenus] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+
+  useEffect(() => {
+    let activo = true;
+
+    async function cargarMenus() {
+      try {
+        setLoading(true);
+        setError(null);
+
+        const data = await fetchPlatos();
+        if (!activo) return;
+
+        const lista = Array.isArray(data) ? data : (data?.content ?? []);
+        setMenus(lista);
+      } catch (err) {
+        if (!activo) return;
+        setError(err.message);
+        setMenus([]);
+      } finally {
+        if (activo) {
+          setLoading(false);
+        }
+      }
+    }
+
+    cargarMenus();
+
+    return () => {
+      activo = false;
+    };
+  }, []);
+
+  if (loading) {
+    return <p>Cargando menús...</p>;
+  }
+
+  if (error) {
+    return <p>No se pudieron cargar los menús: {error}</p>;
+  }
+
+  if (!menus.length) {
+    return <p>No hay menús disponibles</p>;
+  }
+
   return (
-    <div>
-      <Header />
-      <h1 className="titulo_principal">{title}</h1>
-      <p>{mensaje}</p>
-      <Tarjeta/>
-        <Carrusel/>
-      <div className="maps">
-        <iframe
-  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.259204004236!2d-74.04204187192012!3d4.724978466900033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f85ebd78bfb71%3A0x8bbc45cedf43cdd!2sEl%20Santuario!5e0!3m2!1sen!2sco!4v1777338989425!5m2!1sen!2sco"
-  width="600"
-  height="450"
-  style={{ border: 0 }}
-  allowFullScreen=""
-  loading="lazy"
-  referrerPolicy="no-referrer-when-downgrade"
-  title="Mapa de ubicación"
-></iframe>
-      </div>
-      <Footer/>
-      
-    </div>
+    <section className="menus-grid">
+      {menus.map((menu, index) => (
+        <Tarjeta
+          key={menu.id ?? menu._id ?? `${menu.dia ?? "plato"}-${index}`}
+          menu={menu}
+        />
+      ))}
+    </section>
   );
-};
-
-export default Home;
+}
