@@ -29,16 +29,21 @@ input{
 }
 .enlace{
   text-decoration: none;
-  color: #B0E4CC;
+  color: #1f3a2e;
+  font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 .titulo_principal, .titulo_secundario{
-  color: #FF0000;
+  color: #00eeff;
   text-align: center;
+  background-color: #8a407a;
+  font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 .pie_de_pagina{
   background-color: #8A2A78;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  justify-items: center;
 }
 
 .d-block, .w-100{
